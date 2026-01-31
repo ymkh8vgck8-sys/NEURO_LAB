@@ -1,0 +1,27 @@
+<script src="https://cdn.tailwindcss.com"></script>
+<body class="bg-[#050505] text-blue-50 font-mono p-8 md:p-24">
+    <div class="max-w-4xl mx-auto border border-blue-900/30 p-8 bg-blue-900/5">
+        <div class="flex items-center space-x-2 mb-8">
+            <div class="h-3 w-3 bg-blue-500 rounded-full animate-pulse"></div>
+            <span class="text-xs uppercase tracking-widest text-blue-400">System: Neuro_Lab v1.0</span>
+        </div>
+        
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-10">
+            L'INTELLIGENCE <br>
+            <span class="text-blue-500">GÉNÉRATIVE</span> <br>
+            POUR VOTRE MARQUE.
+        </h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 border-t border-blue-900/30 pt-10">
+            <p class="text-zinc-500 text-sm leading-relaxed">
+                Extraction de données, création de médias synthétiques et déploiement de modèles Nano Banana.
+            </p>
+            <div class="flex flex-col space-y-4">
+                <div class="text-[10px] text-blue-400 uppercase tracking-tighter">> INITIALIZING_STREAM</div>
+                <div class="h-1 bg-blue-900/50 w-full">
+                    <div class="h-1 bg-blue-500 w-2/3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
